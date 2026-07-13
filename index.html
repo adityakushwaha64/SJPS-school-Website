@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shiv Jyoti Public School</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Shiv Jyoti Public School, Kushinagar">
+  <meta name="keywords" content="Shiv Jyoti School, Kushinagar School">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <img src="images/logo.png" class="logo">
+  <h1 data-en="Shiv Jyoti Public School" data-hi="शिव ज्योति पब्लिक स्कूल"></h1>
+  <p data-en="Kushinagar, Uttar Pradesh" data-hi="कुशीनगर, उत्तर प्रदेश"></p>
+  <button onclick="toggleLang()">Hindi / English</button>
+</header>
+
+<nav class="navbar">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#academics">Academics</a>
+  <a href="#admissions">Admissions</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+  <h2 data-en="Education with Values" data-hi="संस्कारों के साथ शिक्षा"></h2>
+</section>
+
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>Quality education with discipline and moral values.</p>
+</section>
+
+<section id="academics" class="section light">
+  <h2>Academics</h2>
+  <ul>
+    <li>Primary</li>
+    <li>Middle</li>
+    <li>Senior</li>
+  </ul>
+</section>
+
+<section id="admissions" class="section">
+  <h2>Admissions</h2>
+  <a href="admission-form.pdf" download class="btn">Download Admission Form</a>
+
+  <form id="admissionForm">
+    <input placeholder="Student Name" required>
+    <input placeholder="Class" required>
+    <input placeholder="Parent Mobile" required>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section id="gallery" class="section light">
+  <h2>Gallery</h2>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<div id="popup" onclick="closeImg()">
+  <img id="popupImg">
+</div>
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>📞 +91 995638267</p>
+  <p>✉ info@shivjyoti.com</p>
+  <iframe src="https://www.google.com/maps?q=kushinagar&output=embed"></iframe>
+</section>
+
+<a class="whatsapp" href="https://wa.me/91995638267">WhatsApp</a>
+
+<footer class="footer">
+  © 2026 Shiv Jyoti Public School
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
