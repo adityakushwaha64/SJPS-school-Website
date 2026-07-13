@@ -73,8 +73,7 @@ SJPS-School-Website/
 ## 🎯 Purpose
 This project was created to provide an online presence for SJPS School and showcase information about academics, admissions, events, and school activities.
 
-## 👨‍💻 Author
-**Aditya Kushwaha**
+### https://adityakushwaha64.github.io/SJPS-school-Website/
 
 ## 👨‍💻 Author
 **Aditya Kushwaha**
